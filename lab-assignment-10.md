@@ -1,4 +1,4 @@
-## 1.Create REST services for CRUD operation
+## 1.Create REST services for CRUD operation in MangoDB
 ## 2.Use this REST services and create Web Application which should have following features:
 • User can sign up or login
 • After signup/login, in next page display all the users and details of user
@@ -24,7 +24,7 @@
 
 ![](https://github.com/yatashashank/labassignment-1/blob/master/Lab-10/documentaion/terminal.JPG)
 
-##3.Deploy your application on to Amazon instance and share
+## 3.Deploy your application on to Amazon instance and share
 
 ![](https://github.com/yatashashank/labassignment-1/blob/master/Lab-10/documentaion/aws1.PNG)
 
