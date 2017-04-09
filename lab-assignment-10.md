@@ -30,6 +30,6 @@
 
 ![](https://github.com/yatashashank/labassignment-1/blob/master/Lab-10/documentaion/aws2.PNG)
 
-
+AWS link: https://us-east-2.console.aws.amazon.com/elasticbeanstalk/home?region=us-east-2#/environment/dashboard?applicationName=aselab10&environmentId=e-aj38ujk6yp
 
 
