@@ -32,4 +32,5 @@
 
 AWS link: https://us-east-2.console.aws.amazon.com/elasticbeanstalk/home?region=us-east-2#/environment/dashboard?applicationName=aselab10&environmentId=e-aj38ujk6yp
 
+Environment ID: e-aj38ujk6yp, URL: Sample-env.rekbm38irp.us-east-2.elasticbeanstalk.com 
 
